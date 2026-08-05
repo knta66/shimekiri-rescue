@@ -1,0 +1,14 @@
+name: shimekiri-rescue
+
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      DATABASE_PATH: /data/shimekiri_rescue.db
+    volumes:
+      - rescue_data:/data
+
+volumes:
+  rescue_data:
